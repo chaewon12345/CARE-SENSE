@@ -1,0 +1,3 @@
+﻿person_id,timestamp,message,scripted_scenario
+A,2026-11-08T10:41:45,Synthetic signal shift: caregiver check requested; NOT behavioral-risk prediction,scripted_multimodal_shift
+B,2026-11-08T13:41:45,Synthetic signal shift: caregiver check requested; NOT behavioral-risk prediction,scripted_multimodal_shift

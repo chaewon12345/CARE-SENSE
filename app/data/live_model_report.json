@@ -1,0 +1,96 @@
+{
+  "version": "0.7.1",
+  "dataset": "WHOLLY SYNTHETIC fictional children; sensor noise modelled on HW3 adult test",
+  "interpretation": "unsupervised novelty vs wearer baseline; NOT behaviour prediction",
+  "features": [
+    "hr_z",
+    "eda_log_ratio",
+    "acc_log10"
+  ],
+  "train_windows": 279977,
+  "train_children": 96,
+  "baseline_status": {
+    "eda_unstable": 20,
+    "ok": 358,
+    "hr_insufficient": 5,
+    "eda_saturated": 1
+  },
+  "threshold_quantile": 0.99,
+  "by_quantile": {
+    "0.98": {
+      "threshold": 0.6132541218745174,
+      "checks_normal_days": 18,
+      "hours_normal_days": 162.0,
+      "checks_scripted_days_outside_events": 59,
+      "pre_escalation": {
+        "episodes": 122,
+        "detected": 96,
+        "median_latency_s": 189.0
+      },
+      "excited_play": {
+        "episodes": 61,
+        "with_check": 2
+      },
+      "artifact_checks": 0,
+      "windows": {
+        "ok": 87155,
+        "hr_insufficient": 15035,
+        "eda_artifact": 558,
+        "active_motion": 19263,
+        "eda_saturated": 1161,
+        "eda_insufficient": 388
+      },
+      "false_checks_per_hour_normal_days": 0.1111111111111111
+    },
+    "0.99": {
+      "threshold": 0.6486209370707184,
+      "checks_normal_days": 6,
+      "hours_normal_days": 162.0,
+      "checks_scripted_days_outside_events": 12,
+      "pre_escalation": {
+        "episodes": 122,
+        "detected": 82,
+        "median_latency_s": 201.0
+      },
+      "excited_play": {
+        "episodes": 61,
+        "with_check": 0
+      },
+      "artifact_checks": 0,
+      "windows": {
+        "ok": 87155,
+        "hr_insufficient": 15035,
+        "eda_artifact": 558,
+        "active_motion": 19263,
+        "eda_saturated": 1161,
+        "eda_insufficient": 388
+      },
+      "false_checks_per_hour_normal_days": 0.037037037037037035
+    },
+    "0.995": {
+      "threshold": 0.6798682661608805,
+      "checks_normal_days": 4,
+      "hours_normal_days": 162.0,
+      "checks_scripted_days_outside_events": 4,
+      "pre_escalation": {
+        "episodes": 122,
+        "detected": 68,
+        "median_latency_s": 224.0
+      },
+      "excited_play": {
+        "episodes": 61,
+        "with_check": 0
+      },
+      "artifact_checks": 0,
+      "windows": {
+        "ok": 87155,
+        "hr_insufficient": 15035,
+        "eda_artifact": 558,
+        "active_motion": 19263,
+        "eda_saturated": 1161,
+        "eda_insufficient": 388
+      },
+      "false_checks_per_hour_normal_days": 0.024691358024691357
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "synthetic": true,
+  "description": "Entirely invented three-person demo features, training days 1-7 and independent scripted day 8",
+  "original_study": "Lamb et al. (2026), https://doi.org/10.3389/fpsyt.2026.1850879",
+  "no_study_data_reproduced": true,
+  "fictional_group_note": "ASD and non-ASD labels are narrative only; numeric profiles have no empirical diagnostic or group-difference basis",
+  "python_model_training": "Only A and B; C must not be included as model training input or used as ASD classification target",
+  "paper_context": "30 students, group-level mean±SD for pre-escalation vs non-escalation windows",
+  "limitations": "No real ASD behavior label or real physiological sensor signals, do not evaluate clinical ML performance",
+  "sample_interval_sec": 15,
+  "window_duration_sec": 30,
+  "duration_hours_per_day": 6,
+  "training_days": 7,
+  "thresholds": "experimental demo-only z and persistence, not medical risk cutoffs",
+  "alert_count": 2,
+  "profile_groups": {
+    "A": "fictional autistic child",
+    "B": "fictional autistic child",
+    "C": "fictional non-autistic comparison child"
+  },
+  "alert_events": [
+    {
+      "person_id": "A",
+      "timestamp": "2026-11-08T10:41:45",
+      "message": "Synthetic signal shift: caregiver check requested; NOT behavioral-risk prediction",
+      "scripted_scenario": "scripted_multimodal_shift"
+    },
+    {
+      "person_id": "B",
+      "timestamp": "2026-11-08T13:41:45",
+      "message": "Synthetic signal shift: caregiver check requested; NOT behavioral-risk prediction",
+      "scripted_scenario": "scripted_multimodal_shift"
+    }
+  ],
+  "synthetic_gsr_adc": {
+    "column": "gsr_adc_synthetic",
+    "mapping_for_ui_only": "clamp(round(800 + 500 * eda_tonic_us + ((tick*17)%31-15)),0,4095), tick=15-second time index from local midnight",
+    "not_a_calibration": true,
+    "not_real_sensor_data": true,
+    "model_feature": "not_used",
+    "warning": "This synthetic ADC cannot represent a particular GSR analog front-end or the true 32-Hz 12-bit sensor stream."
+  }
+}

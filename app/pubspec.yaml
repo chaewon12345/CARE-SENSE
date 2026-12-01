@@ -1,0 +1,28 @@
+name: care_sense
+description: CARE:SENSE - ASD child caregiver support wearable prototype (non-clinical)
+publish_to: none
+version: 0.8.1+7
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: 2.3.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/ab_personalized_isolation_forest.json
+    - assets/models/parity_probe_cases.json
+    - assets/models/live_population_isolation_forest.json
+    - assets/models/live_parity_probe_cases.json
+    - assets/models/behavior_prediction_demo_SYNTHETIC.json
+    - assets/models/behavior_prediction_probe.json
+    - assets/replay/day8_three_profiles.json

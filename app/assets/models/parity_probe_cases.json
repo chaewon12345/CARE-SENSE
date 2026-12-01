@@ -1,0 +1,50 @@
+[
+  {
+    "person": "A",
+    "context": "quiet",
+    "raw": [
+      74.94,
+      1.793,
+      0.059
+    ],
+    "expected_score": 0.4472674431838984,
+    "threshold": 0.6199594328504013,
+    "scenario": "none"
+  },
+  {
+    "person": "A",
+    "context": "study",
+    "raw": [
+      108.47,
+      2.466,
+      0.13
+    ],
+    "expected_score": 0.7414274153063115,
+    "threshold": 0.6199594328504013,
+    "scenario": "scripted_multimodal_shift"
+  },
+  {
+    "person": "B",
+    "context": "quiet",
+    "raw": [
+      99.63,
+      3.207,
+      0.069
+    ],
+    "expected_score": 0.45570872949276253,
+    "threshold": 0.6108438000117733,
+    "scenario": "none"
+  },
+  {
+    "person": "B",
+    "context": "study",
+    "raw": [
+      122.7,
+      3.967,
+      0.191
+    ],
+    "expected_score": 0.7356112861122337,
+    "threshold": 0.6108438000117733,
+    "scenario": "scripted_multimodal_shift"
+  }
+]

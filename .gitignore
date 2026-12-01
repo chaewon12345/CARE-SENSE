@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# 앱 배포 zip·백업 폴더 (용량 큼, 코드에 포함 안 함)
+app/dist/
+app/_backup_*/

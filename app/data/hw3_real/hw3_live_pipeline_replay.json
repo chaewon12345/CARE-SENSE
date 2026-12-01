@@ -1,0 +1,53 @@
+{
+  "note": "Replay the REAL HW3 sensor-check recordings (adult tester, 2026-11-26) through\nthe exact in-app live pipeline: 100 Hz rows -> 1 Hz -> baseline -> windows -> score.\n\nThe recordings are 1-4 minutes long, shorter than the 300 s baseline the app needs,\nso this check uses a REDUCED 60 s baseline (min 20/40/40 valid seconds) only to see\nwhether the real stream produces scorable windows at all. Not an accuracy test.",
+  "files": {
+    "hr1": {
+      "seconds_1hz": 62,
+      "valid_seconds": {
+        "hr": 21,
+        "eda_contact": 1,
+        "eda_saturated": 0,
+        "acc": 62
+      },
+      "baseline": "eda_insufficient",
+      "window_status": {},
+      "scores": []
+    },
+    "hr2": {
+      "seconds_1hz": 202,
+      "valid_seconds": {
+        "hr": 54,
+        "eda_contact": 0,
+        "eda_saturated": 0,
+        "acc": 202
+      },
+      "baseline": "hr_insufficient",
+      "window_status": {},
+      "scores": []
+    },
+    "motion": {
+      "seconds_1hz": 137,
+      "valid_seconds": {
+        "hr": 0,
+        "eda_contact": 14,
+        "eda_saturated": 0,
+        "acc": 137
+      },
+      "baseline": "hr_insufficient",
+      "window_status": {},
+      "scores": []
+    },
+    "gsr": {
+      "seconds_1hz": 219,
+      "valid_seconds": {
+        "hr": 0,
+        "eda_contact": 194,
+        "eda_saturated": 85,
+        "acc": 219
+      },
+      "baseline": "hr_insufficient",
+      "window_status": {},
+      "scores": []
+    }
+  }
+}

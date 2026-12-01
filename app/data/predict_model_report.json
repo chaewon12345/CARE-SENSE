@@ -1,0 +1,121 @@
+{
+  "version": "0.8.0-demo",
+  "warning": "Synthetic invented labels. Measures how well the model recovers the generator rule, NOT real-world prediction accuracy.",
+  "horizon_s": 300,
+  "features": [
+    "hr_z",
+    "eda_lr",
+    "acc_log",
+    "hr_z_1m",
+    "eda_lr_1m",
+    "hr_slope_2m",
+    "eda_slope_2m",
+    "eda_slope_4m",
+    "acc_log_4m",
+    "active_frac_4m"
+  ],
+  "windows": {
+    "train": [
+      185066,
+      5496
+    ],
+    "val": [
+      45486,
+      1030
+    ],
+    "test": [
+      77024,
+      2369
+    ]
+  },
+  "window_auc_test": 0.8047847253691732,
+  "threshold": 0.425,
+  "persist": 2,
+  "cooldown_s": 600,
+  "test": {
+    "hours": 540.0,
+    "false_alerts": 31,
+    "precursor_behavior": [
+      43,
+      138
+    ],
+    "sudden_behavior": [
+      0,
+      38
+    ],
+    "false_precursor_alerted": [
+      15,
+      55
+    ],
+    "median_lead_s": 104.0,
+    "false_alerts_per_hour": 0.05740740740740741
+  },
+  "test_at_other_thresholds": {
+    "0.3": {
+      "hours": 540.0,
+      "false_alerts": 56,
+      "precursor_behavior": [
+        64,
+        138
+      ],
+      "sudden_behavior": [
+        0,
+        38
+      ],
+      "false_precursor_alerted": [
+        24,
+        55
+      ],
+      "median_lead_s": 99.0,
+      "false_alerts_per_hour": 0.1037037037037037
+    },
+    "0.5": {
+      "hours": 540.0,
+      "false_alerts": 22,
+      "precursor_behavior": [
+        35,
+        138
+      ],
+      "sudden_behavior": [
+        0,
+        38
+      ],
+      "false_precursor_alerted": [
+        12,
+        55
+      ],
+      "median_lead_s": 121.0,
+      "false_alerts_per_hour": 0.040740740740740744
+    },
+    "0.7": {
+      "hours": 540.0,
+      "false_alerts": 7,
+      "precursor_behavior": [
+        15,
+        138
+      ],
+      "sudden_behavior": [
+        0,
+        38
+      ],
+      "false_precursor_alerted": [
+        6,
+        55
+      ],
+      "median_lead_s": 106.0,
+      "false_alerts_per_hour": 0.012962962962962963
+    }
+  },
+  "feature_importance": {
+    "hr_z": 0.2511,
+    "eda_lr": 0.1414,
+    "acc_log": 0.098,
+    "hr_z_1m": 0.0431,
+    "eda_lr_1m": 0.0276,
+    "hr_slope_2m": 0.0147,
+    "eda_slope_2m": 0.0552,
+    "eda_slope_4m": 0.1424,
+    "acc_log_4m": 0.2159,
+    "active_frac_4m": 0.0105
+  }
+}
